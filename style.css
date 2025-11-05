@@ -1,0 +1,29 @@
+*{
+    padding: 0;
+    margin: 0;
+    background-color: #1a1a1a; /*Mudar a cor de fundo*/
+}
+
+
+
+
+li a{
+    text-decoration: none;/* Remove o sublinhado */
+font-size: 20px; /* Tamanho da fonte*/
+color: #ffffff;
+}
+
+li{
+    list-style: none; /*Remover formatação da lista*/
+}
+
+#logo{
+    
+    height: 100px; /*Altura*/
+    width: 180px; /*Largura*/
+}
+
+ul{
+    display: flex; /*Indicar a propriedade FlexBox*/
+    flex-direction: row; /*Colocar os elementos ou na horizontal ou na vertical*/
+}
